@@ -73,13 +73,7 @@ The skill itself is the playbook. The project instruction is what makes the play
 
 ## Validation
 
-Validate the skill folder with any Agent Skills-compatible validator. For example:
-
-```bash
-skills-ref validate ./unknowns-field-guide
-```
-
-If your client ships a skill-creator or validator plugin, use that client's validator as the final check.
+Validate with the skill tooling in your client, if available. At minimum, confirm `unknowns-field-guide/SKILL.md` has valid YAML frontmatter with `name` and `description`, then install it locally and invoke `/unknowns-field-guide` in Claude Code.
 
 ## License
 

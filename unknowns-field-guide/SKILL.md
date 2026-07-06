@@ -1,7 +1,6 @@
 ---
 name: unknowns-field-guide
-description: Use at the start of implementation or long-horizon work before writing code, especially when requirements are ambiguous, the codebase area is unfamiliar, the task spans several steps, or choices may affect architecture, UX, security, data models, cost, or reviewer buy-in. Discovers and manages unknowns with a blindspot pass, unknown unknowns review, brainstorm, prototype, interview, reference scan, implementation plan, implementation notes, explainer, pitch, and quiz.
-license: MIT
+description: Use before writing code for ambiguous, unfamiliar, multi-step, or reviewer-sensitive implementation work. Runs a blindspot pass for unknown unknowns, explores prototypes and references, plans likely-to-change decisions first, logs deviations, explains the result, and quizzes understanding.
 ---
 
 # Unknowns Field Guide
